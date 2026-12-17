@@ -6,6 +6,8 @@
 [![Data: CC0 1.0](https://img.shields.io/badge/data-CC0%201.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 
+**Status: stable.** Data complete; corrections welcome.
+
 A tidier and open-data version of CDB90 (CAA Database of Battles, Version 1990).
 This used to be called CDB13, which I thought was an amusing name, but seemed to make people think I added to the CDB90 data.
 
